@@ -2,7 +2,7 @@ import 'react-chart-editor/lib/react-chart-editor.css';
 import PlotlyEditor from 'react-chart-editor';
 import PropTypes from 'prop-types';
 import React, {Component} from 'react';
-import plotly from 'plotly.js/dist/plotly';
+import plotly from '../../../src/plotly/dist/plotly';
 import {bindActionCreators} from 'redux';
 import {connect} from 'react-redux';
 import * as actions from './actions';

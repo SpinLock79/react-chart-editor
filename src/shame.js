@@ -1,8 +1,8 @@
 /*
  * DELETE THIS FILE. EVERYTHING NEEDS TO FIND A HOME.
  */
-import {getFromId} from 'plotly.js/src/plots/cartesian/axis_ids';
-import nestedProperty from 'plotly.js/src/lib/nested_property';
+import {getFromId} from '../../plotly.js/src/plots/cartesian/axis_ids';
+import nestedProperty from '../../plotly.js/src/lib/nested_property';
 
 // Temporary fix for:
 // https://github.com/plotly/react-chart-editor/issues/103

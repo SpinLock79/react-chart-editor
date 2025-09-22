@@ -3,7 +3,7 @@ import NumericInput from '../widgets/NumericInput';
 import PropTypes from 'prop-types';
 import React, {Component} from 'react';
 import {connectToContainer} from 'lib';
-import nestedProperty from 'plotly.js/src/lib/nested_property';
+import nestedProperty from '../../../../plotly.js/src/lib/nested_property';
 
 export class UnconnectedDualNumericFraction extends Component {
   constructor(props, context) {

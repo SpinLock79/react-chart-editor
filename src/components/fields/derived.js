@@ -133,9 +133,9 @@ export const BinningDropdown = connectToContainer(UnconnectedDropdown, {
   modifyPlotProps: (props, context, plotProps) => {
     const {localize: _} = context;
     const axis =
-      plotProps.fullContainer.type === 'histogram2d'
+      plotProps.fullContainer?.type === 'histogram2d'
         ? 'Z'
-        : plotProps.fullContainer.orientation === 'v'
+        : plotProps.fullContainer?.orientation === 'v'
         ? 'Y'
         : 'X';
     plotProps.options = [
@@ -422,6 +422,7 @@ export const AnnotationRef = connectToContainer(UnconnectedDropdown, {
     const axes = getAllAxes(context.fullLayout).filter((a) => a._id);
     if (axes.length > 0) {
       plotProps.options = [
+        {label: _('Area'), value: 'area'},
         {label: _('Canvas'), value: 'paper'},
         ...computeAxesRefOptions(axes, props.attr),
       ];
@@ -441,7 +442,7 @@ export const AnnotationRef = connectToContainer(UnconnectedDropdown, {
          * Behaviour copied from plot.ly/create
          */
         const update = {[props.attr]: v};
-        if (v !== 'paper') {
+        if (v !== 'paper' && v !== 'area') {
           update[`a${props.attr}`] = v;
         }
 
@@ -458,6 +459,7 @@ export const PositioningRef = connectToContainer(UnconnectedDropdown, {
     const axes = getAllAxes(context.fullLayout).filter((a) => a._id);
     if (axes.length > 0) {
       plotProps.options = [
+        {label: 'Area', value: 'area'},
         {label: 'Canvas', value: 'paper'},
         ...computeAxesRefOptions(axes, props.attr),
       ];
@@ -475,7 +477,9 @@ export const PositioningNumeric = connectToContainer(UnconnectedNumericOrDate, {
     if (
       fullContainer &&
       (fullContainer[props.attr[0] + 'ref'] === 'paper' ||
-        fullContainer[props.attr[props.attr.length - 1] + 'ref'] === 'paper')
+        fullContainer[props.attr[props.attr.length - 1] + 'ref'] === 'paper' ||
+        fullContainer[props.attr[0] + 'ref'] === 'area' ||
+        fullContainer[props.attr[props.attr.length - 1] + 'ref'] === 'area')
     ) {
       plotProps.units = '%';
       plotProps.showSlider = true;

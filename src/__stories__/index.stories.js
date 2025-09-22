@@ -1,6 +1,6 @@
 import React from 'react';
 import {TestEditor, setupGraphDiv, fixtures} from 'lib/test-utils';
-import plotly from 'plotly.js/dist/plotly';
+import plotly from '../plotly/dist/plotly';
 
 import {PanelMenuWrapper} from '../components';
 import {customConfigTest} from '../../dev/customConfigTest';

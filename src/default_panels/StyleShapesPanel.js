@@ -29,7 +29,14 @@ const StyleShapesPanel = (props, {localize: _}) => (
         {label: _('Ellipse'), value: 'circle'},
       ]}
     />
-
+    <Radio
+      label={_('Relative to Grid')}
+      attr="layer"
+      options={[
+        {label: _('Below'), value: 'below'},
+        {label: _('Above'), value: 'above'},
+      ]}
+    />
     <PlotlySection name={_('Horizontal Boundaries')}>
       <PositioningRef label={_('Relative to')} attr="xref" />
       <PositioningNumeric label={_('Start Point')} attr="x0" />

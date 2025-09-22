@@ -1,6 +1,6 @@
 /* eslint-disable no-console */
 
-import nestedProperty from 'plotly.js/src/lib/nested_property';
+import nestedProperty from '../../../plotly.js/src/lib/nested_property';
 import isNumeric from 'fast-isnumeric';
 import {MULTI_VALUED, MULTI_VALUED_PLACEHOLDER} from './constants';
 

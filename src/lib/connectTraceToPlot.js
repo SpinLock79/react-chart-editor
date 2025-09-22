@@ -1,6 +1,6 @@
 import React, {Component} from 'react';
 import PropTypes from 'prop-types';
-import nestedProperty from 'plotly.js/src/lib/nested_property';
+import nestedProperty from '../../../plotly.js/src/lib/nested_property';
 import {
   getDisplayName,
   plotlyTraceToCustomTrace,
@@ -36,7 +36,7 @@ export default function connectTraceToPlot(WrappedComponent) {
 
       this.childContext = {
         getValObject: (attr) =>
-          !plotly
+          !plotly || !fullTrace
             ? null
             : plotly.PlotSchema.getTraceValObject(fullTrace, nestedProperty({}, attr).parts),
         updateContainer: this.updateTrace,

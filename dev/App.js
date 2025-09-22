@@ -1,6 +1,6 @@
 import React, {Component} from 'react';
 import {hot} from 'react-hot-loader/root';
-import plotly from 'plotly.js/dist/plotly-with-meta';
+import plotly from '../src/plotly/dist/plotly-with-meta';
 import '../src/styles/main.scss';
 import AceEditor from 'react-ace';
 import Select from 'react-select';

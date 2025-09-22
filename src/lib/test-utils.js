@@ -1,5 +1,5 @@
-import plotlyCartesian from 'plotly.js/dist/plotly-cartesian';
-import {extendDeep} from 'plotly.js/src/lib/extend';
+import plotlyCartesian from '../../../plotly.js/dist/plotly-cartesian';
+import {extendDeep} from '../../../plotly.js/src/lib/extend';
 import EditorControls from '../EditorControls';
 import {configure, mount, shallow} from 'enzyme';
 import {dereference} from '../lib';

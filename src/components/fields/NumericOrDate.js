@@ -3,8 +3,8 @@ import {UnconnectedNumeric} from './Numeric';
 import PropTypes from 'prop-types';
 import React, {Component} from 'react';
 import {connectToContainer} from 'lib';
-import {isDateTime} from 'plotly.js/src/lib';
-import {isJSDate} from 'plotly.js/src/lib/dates';
+import {isDateTime} from '../../../../plotly.js/src/lib';
+import {isJSDate} from '../../../../plotly.js/src/lib/dates';
 import {UnconnectedDateTimePicker} from './DateTimePicker';
 
 export class UnconnectedNumericOrDate extends Component {

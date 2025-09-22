@@ -35,7 +35,7 @@ import * as PlotlyIcons from 'plotly-icons';
 import striptags from './striptags';
 import {capitalize, lowerCase, upperCase, removeNonWord, camelCase, pascalCase} from './strings';
 import {getColorscale} from 'react-colorscales';
-import {templateString} from 'plotly.js/src/lib';
+import * as lib from '../../../plotly.js/src/lib';
 
 const TOO_LIGHT_FACTOR = 0.8;
 
@@ -185,7 +185,7 @@ function adjustColorscale(colorscale, numberOfNeededColors, colorscaleType, conf
 function getFullTrace(props, context) {
   let fullTrace = {};
   if (context.fullData && context.data) {
-    if (props.fullDataArrayPosition) {
+    if (props.fullDataArrayPosition?.length && props.fullDataArrayPosition?.[0]) {
       // fullDataArrayPosition will be supplied in panels that have the canGroup prop
       fullTrace = context.fullData[props.fullDataArrayPosition[0]];
     } else {
@@ -213,7 +213,7 @@ function getParsedTemplateString(originalString, context) {
   let text = originalString;
 
   if (originalString && context) {
-    text = templateString(originalString, context);
+    text = lib.templateString(originalString, context);
   }
 
   return text === '' && originalString ? originalString : text;

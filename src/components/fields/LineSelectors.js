@@ -1,7 +1,7 @@
 import Dropdown from './Dropdown';
 import PropTypes from 'prop-types';
 import React, {Component} from 'react';
-import nestedProperty from 'plotly.js/src/lib/nested_property';
+import nestedProperty from '../../../../plotly.js/src/lib/nested_property';
 import {tooLight} from 'lib';
 import {COLORS, MULTI_VALUED} from 'lib/constants';
 

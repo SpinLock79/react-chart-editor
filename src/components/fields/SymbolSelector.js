@@ -2,7 +2,7 @@ import Field from './Field';
 import PropTypes from 'prop-types';
 import React, {Component} from 'react';
 import SymbolSelectorWidget from '../widgets/SymbolSelector';
-import nestedProperty from 'plotly.js/src/lib/nested_property';
+import nestedProperty from '../../../../plotly.js/src/lib/nested_property';
 import {connectToContainer, tooLight} from 'lib';
 import {MULTI_VALUED, COLORS} from 'lib/constants';
 

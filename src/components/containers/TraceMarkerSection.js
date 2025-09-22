@@ -14,10 +14,10 @@ class TraceMarkerSection extends Component {
 
   setLocals(context) {
     const _ = this.context.localize;
-    const traceType = context.fullContainer.type;
-    if (['bar', 'histogram', 'funnel', 'waterfall'].includes(traceType)) {
+    const traceType = context.fullContainer?.type;
+    if (traceType && ['bar', 'histogram', 'funnel', 'waterfall'].includes(traceType)) {
       this.name = _('Bars');
-    } else if (['funnelarea', 'pie', 'sunburst', 'treemap'].includes(traceType)) {
+    } else if (traceType && ['funnelarea', 'pie', 'sunburst', 'treemap'].includes(traceType)) {
       this.name = _('Segments');
     } else {
       this.name = _('Points');
